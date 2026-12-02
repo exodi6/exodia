@@ -298,7 +298,7 @@
     <!-- Fonts load without blocking the first paint (display=swap shows system Arabic text until Cairo arrives) -->
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="assets/styles.css?v=20261202a" />
+    <link rel="stylesheet" href="assets/styles.css?v=20261202b" />
   </head>
   <body>
     <a href="#hero" class="visually-hidden">تخطى إلى المحتوى الرئيسي</a>
@@ -366,20 +366,13 @@
             <div class="reviews__stars" aria-hidden="true">★★★★★</div>
           </div>
 
-          <div class="reviews__gate reveal" id="reviewsGate">
-            <button class="btn btn-secondary btn-lg">اضغط لعرض لقطات الشات الحقيقية</button>
-          </div>
-
-          <div class="reviews__grid is-hidden" id="reviewsGrid">
+          <div class="reviews__grid" id="reviewsGrid">
             <div class="review-shot reveal" data-full="assets/photo_1_2026-07-30_11-56-45.jpg"><img src="assets/photo_1_2026-07-30_11-56-45.jpg" alt="لقطة شات واتساب حقيقية من عميل EXODIA رقم 1" loading="lazy" /></div>
             <div class="review-shot reveal" data-full="assets/photo_2_2026-07-30_11-56-45.jpg"><img src="assets/photo_2_2026-07-30_11-56-45.jpg" alt="لقطة شات واتساب حقيقية من عميل EXODIA رقم 2" loading="lazy" /></div>
             <div class="review-shot reveal" data-full="assets/photo_3_2026-07-30_11-56-45.jpg"><img src="assets/photo_3_2026-07-30_11-56-45.jpg" alt="لقطة شات واتساب حقيقية من عميل EXODIA رقم 3" loading="lazy" /></div>
             <div class="review-shot reveal" data-full="assets/photo_4_2026-07-30_11-56-45.jpg"><img src="assets/photo_4_2026-07-30_11-56-45.jpg" alt="لقطة شات واتساب حقيقية من عميل EXODIA رقم 4" loading="lazy" /></div>
             <div class="review-shot reveal" data-full="assets/photo_5_2026-07-30_11-56-45.jpg"><img src="assets/photo_5_2026-07-30_11-56-45.jpg" alt="لقطة شات واتساب حقيقية من عميل EXODIA رقم 5" loading="lazy" /></div>
             <div class="review-shot reveal" data-full="assets/photo_6_2026-07-30_11-56-45.jpg"><img src="assets/photo_6_2026-07-30_11-56-45.jpg" alt="لقطة شات واتساب حقيقية من عميل EXODIA رقم 6" loading="lazy" /></div>
-          </div>
-          <div class="reviews__hide is-hidden" id="reviewsHideWrap">
-            <button class="btn btn-secondary" id="reviewsHideBtn">إخفاء لقطات الشات</button>
           </div>
           <p class="reviews__note"><span data-review-count>6</span> محادثات واتساب فعلية من عملاء بعد تفعيل المكتبة</p>
         </div>
@@ -896,7 +889,7 @@
       </div>
     </div>
 
-    <script src="assets/main.js?v=20261202a"></script>
+    <script src="assets/main.js?v=20261202b"></script>
 
     <!-- Exodia Sheet Integration (receipt compress + upload, then post the order) -->
     <script>
