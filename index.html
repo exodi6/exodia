@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self' https://www.facebook.com" />
     <!-- Google Analytics (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1RX5HKZ09"></script>
     <script>
@@ -235,10 +235,68 @@
       ]
     }
     </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "X Vision",
+          "description": "إضافة لأدوبي Premiere Pro: قوالب وأنيميشن نصوص ومؤثرات جاهزة جوه بريمير، بدعم كامل للعربي.",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "Windows, macOS",
+          "softwareRequirements": "Adobe Premiere Pro 2022 أو أحدث",
+          "image": "https://ex0dia.com/assets/shot-xvision.jpg",
+          "url": "https://ex0dia.com/#x-vision",
+          "offers": { "@type": "Offer", "price": "599", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://ex0dia.com/#x-vision" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "X LAB",
+          "description": "بانل لأدوبي After Effects: احفظ أي عنصر أو كومب بكل خصائصه واستخدمه في أي مشروع بضغطة زر.",
+          "applicationCategory": "MultimediaApplication",
+          "softwareRequirements": "Adobe After Effects",
+          "image": "https://ex0dia.com/assets/shot-xlab.jpg",
+          "url": "https://ex0dia.com/#x-lab",
+          "offers": { "@type": "Offer", "price": "799", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://ex0dia.com/#x-lab" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Talkcut",
+          "description": "إضافة لأدوبي Premiere Pro: اقطع الصمت واكتب الكابشن العربي تلقائيًا، من غير ما تخرج من بريمير.",
+          "applicationCategory": "MultimediaApplication",
+          "softwareRequirements": "Adobe Premiere Pro",
+          "image": "https://ex0dia.com/assets/shot-autocut.jpg",
+          "url": "https://ex0dia.com/#talkcut",
+          "offers": { "@type": "Offer", "price": "699", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://ex0dia.com/#talkcut" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Text Motion",
+          "description": "إضافة لأدوبي Premiere Pro: نصوص متحركة جاهزة تنزل على التايم لاين بضغطة وتتعدل بسهولة.",
+          "applicationCategory": "MultimediaApplication",
+          "softwareRequirements": "Adobe Premiere Pro",
+          "image": "https://ex0dia.com/assets/shot-textpresets.jpg",
+          "url": "https://ex0dia.com/#text-motion",
+          "offers": { "@type": "Offer", "price": "499", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://ex0dia.com/#text-motion" }
+        },
+        {
+          "@type": "Product",
+          "name": "الباقة الكاملة: مكتبة EXODIA + X Vision + X LAB + Talkcut + Text Motion",
+          "brand": { "@type": "Brand", "name": "EXODIA" },
+          "image": "https://ex0dia.com/assets/shot-library.jpg",
+          "url": "https://ex0dia.com/#pricing",
+          "offers": { "@type": "Offer", "price": "1699", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://ex0dia.com/#pricing" }
+        }
+      ]
+    }
+    </script>
     <link rel="icon" type="image/jpeg" href="assets/exodia-logo.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Fonts load without blocking the first paint (display=swap shows system Arabic text until Cairo arrives) -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"></noscript>
     <link rel="stylesheet" href="assets/styles.css?v=20261117a" />
   </head>
   <body>
@@ -303,7 +361,7 @@
       <section id="feedback" class="reviews">
         <div class="container">
           <div class="section-head reveal">
-            <span class="eyebrow">آراء وتقييمات العملاء (شراء مؤكد)</span>
+            <h2 class="eyebrow">آراء وتقييمات العملاء (شراء مؤكد)</h2>
             <div class="reviews__stars" aria-hidden="true">★★★★★</div>
           </div>
 
@@ -331,6 +389,7 @@
       <section id="pricing" class="pricing">
         <div class="container">
           <div class="section-head reveal">
+            <h2 class="visually-hidden">أسعار مكتبة EXODIA وإضافات Premiere Pro و After Effects</h2>
             <span class="plan-cards__hint">(اسحب لتصفح الباقات) ←</span>
           </div>
 
