@@ -34,7 +34,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/styles.css" />
+    <link rel="stylesheet" href="assets/styles.css?v=20261202a" />
     <style>
       .trial-page{ min-height: 100vh; display: flex; flex-direction: column; }
       .trial-top{ padding: var(--sp-4) 0; border-bottom: 1px solid var(--border); }
@@ -49,9 +49,9 @@
       .trial-products{ display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2); }
       .trial-product{ display: flex; align-items: center; gap: .55em; padding: .8em .9em; border: 1.5px solid var(--border-strong); border-radius: var(--radius-md); background: var(--bg-2); cursor: pointer; font-size: var(--text-sm); font-weight: 700; }
       .trial-product input{ accent-color: var(--brand); width: auto; margin: 0; }
-      .trial-product:has(input:checked){ border-color: var(--brand); background: rgba(9,172,233,0.1); }
+      .trial-product:has(input:checked){ border-color: var(--brand); background: var(--bg-2); }
       .trial-hp{ position: absolute; inset-inline-start: -9999px; width: 1px; height: 1px; overflow: hidden; }
-      .trial-form-error{ display: none; margin-bottom: var(--sp-3); padding: .8em 1em; border-radius: var(--radius-sm); background: rgba(239,68,68,.12); border: 1px solid rgba(239,68,68,.4); color: #fecaca; font-size: var(--text-sm); line-height: 1.7; }
+      .trial-form-error{ display: none; margin-bottom: var(--sp-3); padding: .8em 1em; border-radius: var(--radius-sm); background: rgba(239,68,68,.12); border: 1px solid rgba(239,68,68,.4); color: #9b1c1c; font-size: var(--text-sm); line-height: 1.7; }
       .trial-form-error.is-shown{ display: block; }
       .trial-note{ margin-top: var(--sp-4); color: var(--text-3); font-size: var(--text-xs); line-height: 1.8; text-align: center; }
       .trial-done{ text-align: center; }

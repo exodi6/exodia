@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f5f0" />
     <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self' https://www.facebook.com" />
     <!-- Google Analytics (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1RX5HKZ09"></script>
@@ -297,7 +298,7 @@
     <!-- Fonts load without blocking the first paint (display=swap shows system Arabic text until Cairo arrives) -->
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="assets/styles.css?v=20261117a" />
+    <link rel="stylesheet" href="assets/styles.css?v=20261202a" />
   </head>
   <body>
     <a href="#hero" class="visually-hidden">تخطى إلى المحتوى الرئيسي</a>
@@ -463,6 +464,7 @@
             <div class="product-card" data-product="xlab" role="button" tabindex="0" aria-pressed="false">
               <div class="product-card__visual product-card__visual--xlab">
                 <img src="assets/shot-xlab.jpg" alt="X LAB لأدوبي أفتر إفكتس" loading="lazy" />
+                <button type="button" class="demo-btn" data-demo="xlab" data-demo-title="X LAB شغالة على الشاشة" aria-haspopup="dialog"><span class="demo-btn__play" aria-hidden="true">▶</span> شوف الأداة شغالة <span class="demo-btn__len">34 ث</span></button>
               </div>
               <div class="flash" id="xlFlash" hidden>
                 <div class="flash__top">
@@ -520,6 +522,7 @@
             <div class="product-card" data-product="autocut" role="button" tabindex="0" aria-pressed="false">
               <div class="product-card__visual product-card__visual--autocut">
                 <img src="assets/shot-autocut.jpg" alt="Talkcut لأدوبي بريمير برو: قص الصمت وكابشن متحرك وتحميل فيديوهات" loading="lazy" />
+                <button type="button" class="demo-btn" data-demo="talkcut" data-demo-title="Talkcut شغالة على الشاشة" aria-haspopup="dialog"><span class="demo-btn__play" aria-hidden="true">▶</span> شوف الأداة شغالة <span class="demo-btn__len">25 ث</span></button>
               </div>
               <h3 class="product-card__title"><bdi>Talkcut</bdi> <span class="product-card__host">Premiere Pro</span></h3>
               <p class="product-card__desc">اقطع الصمت واكتب الكابشن العربي تلقائيًا، من غير ما تخرج من بريمير.</p>
@@ -554,6 +557,7 @@
               <span class="product-card__savings-ribbon product-card__launch-ribbon" id="tmRibbon" hidden>🔥 خصم 50% · ينتهي بعد <span id="tmCountdown">--</span></span>
               <div class="product-card__visual product-card__visual--textpresets">
                 <img src="assets/shot-textpresets.jpg" alt="Text Motion لأدوبي بريمير برو" loading="lazy" />
+                <button type="button" class="demo-btn" data-demo="text-motion" data-demo-title="Text Motion شغالة على الشاشة" aria-haspopup="dialog"><span class="demo-btn__play" aria-hidden="true">▶</span> شوف الأداة شغالة <span class="demo-btn__len">26 ث</span></button>
               </div>
               <h3 class="product-card__title"><bdi>Text Motion</bdi> <span class="product-card__host">Premiere Pro</span></h3>
               <p class="product-card__desc">نصوص متحركة جاهزة تنزل على التايم لاين بضغطة وتتعدل بسهولة.</p>
@@ -842,6 +846,10 @@
     </div>
 
     <!-- ============ VIDEO MODAL ============ -->
+    <div class="demo-modal" id="demoModal" role="dialog" aria-modal="true" aria-label="فيديو الأداة">
+      <button class="video-modal__close demo-modal__close" aria-label="إغلاق">✕</button>
+      <div class="demo-modal__frame"><video id="demoVideo" controls playsinline preload="none"></video></div>
+    </div>
     <div class="video-modal" id="videoModal">
       <button class="video-modal__close" aria-label="إغلاق">✕</button>
       <div class="video-modal__frame" id="videoModalFrame"></div>
@@ -888,7 +896,7 @@
       </div>
     </div>
 
-    <script src="assets/main.js?v=20261117a"></script>
+    <script src="assets/main.js?v=20261202a"></script>
 
     <!-- Exodia Sheet Integration (receipt compress + upload, then post the order) -->
     <script>

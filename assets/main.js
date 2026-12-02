@@ -197,6 +197,35 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeVideoModal(); });
   }
 
+  /* ---------- Extension demos: real reels, loaded and played only when the visitor asks ---------- */
+  var demoModal = document.getElementById("demoModal");
+  var demoVideo = document.getElementById("demoVideo");
+  if (demoModal && demoVideo) {
+    var closeDemo = function () {
+      demoModal.classList.remove("is-open");
+      demoVideo.pause();
+      demoVideo.removeAttribute("src");
+      demoVideo.load();
+    };
+    document.querySelectorAll(".demo-btn").forEach(function (b) {
+      b.addEventListener("click", function (e) {
+        e.stopPropagation(); /* watching a demo never adds/removes the product */
+        var key = b.dataset.demo;
+        demoVideo.poster = "assets/demos/" + key + ".jpg";
+        demoVideo.src = "assets/demos/" + key + ".mp4";
+        demoVideo.setAttribute("aria-label", b.dataset.demoTitle || "فيديو الأداة");
+        demoModal.classList.add("is-open");
+        var p = demoVideo.play();
+        if (p && p.catch) p.catch(function () {});
+        if (typeof gtag !== "undefined") gtag("event", "video_start", { video_title: key });
+      });
+    });
+    demoModal.addEventListener("click", function (e) {
+      if (e.target === demoModal || e.target.closest(".demo-modal__close")) closeDemo();
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && demoModal.classList.contains("is-open")) closeDemo(); });
+  }
+
   /* ---------- Library index: a button inside the bundle card, opened in a modal ---------- */
   var bundleIndexTrigger = document.getElementById("bundleIndexTrigger");
   var indexModal = document.getElementById("indexModal");
